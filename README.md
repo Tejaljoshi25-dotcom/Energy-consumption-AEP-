@@ -32,7 +32,8 @@ We isolated extreme operational shocks from normal grid baseline activity using 
 * **Climate Shocks Isolated:** Massive upper outliers were captured stretching beyond **22,500 MW**, statistically identifying extreme weather events (severe heatwaves/polar vortex shocks) that forced emergency grid operations.
 * **Grid Resilience:** The lower baseline safely holds at **9,581 MW**, proving the grid maintained minimum structural safety across 14 years without total collapse.
 
-"C:\Users\tejal\OneDrive\Pictures\Screenshots\Screenshot 2026-06-23 161753.png"
+<img width="1360" height="475" alt="Screenshot 2026-06-23 161753" src="https://github.com/user-attachments/assets/23d95128-a598-4920-9525-b4e7ac376f1f" />
+
 
 ### 2. Temporal Variation Dashboard (Hypothesis 1 Testing)
 We engineered a compact, non-scrolling multi-panel layout (2x2 custom grid) to track time-based volatility across Hours, Days, and Months.
@@ -44,6 +45,9 @@ Using automated feature engineering with the `holidays` database, we tracked con
 * **The Discovery:** While standard days follow regular habits, the morning hours (**07:00–09:00**) of a post-holiday working day experience a sudden **5% to 8% demand surge ('Rebound Shock')**.
 * **Engineering Insight:** This captures the physical reality of heavy manufacturing industries simultaneously restarting cold machinery after a long holiday closure, pulling massive starting current from the grid.
 * **Statistical Outcome:** **Alternative Hypothesis 3 is ACCEPTED.** Grid operators must dynamically buffer capacity for post-holiday mornings to prevent localized blackouts.
+
+  <img width="1421" height="577" alt="Screenshot 2026-06-23 162751" src="https://github.com/user-attachments/assets/b0225604-c2e1-434b-a322-6abb1eeeef96" />
+
 
 ### 4. Macro Long-Term Trend & Economic Footprints
 We evaluated the year-over-year macro consumption shifts from 2004 moving up to 2018.
