@@ -74,6 +74,6 @@ Before deploying predictive algorithms, we statistically validated our lag featu
 If you are looking for a **Data Scientist** who loves translating heavy time-series infrastructure challenges into scalable predictive solutions,
 let's connect!
 
-* **LinkedIn:** [linkedin.com/in/tejal-joshi-137b2b391]
+* **LinkedIn:** [https://www.linkedin.com/in/tejal-joshi-137b2b391/]
 
 * **Email:** [tejaljoshi1212@gmail.com]
