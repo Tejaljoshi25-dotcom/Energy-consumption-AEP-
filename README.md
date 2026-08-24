@@ -1,22 +1,22 @@
 # Energy-consumption-AEP-
 
-# ⚡ AEP Smart Grid Load Forecasting: Advanced EDA & Hypothesis Testing
+#  AEP Smart Grid Load Forecasting: Advanced EDA & Hypothesis Testing
 
-## 📌 Executive Summary & Business Problem
+##  Executive Summary & Business Problem
 In smart grid operations, electricity demand changes every single minute. Grid operators face a massive balancing challenge: **under-production** triggers catastrophic blackouts and grid failures, while **over-production** leads to massive financial waste and lost energy because electricity cannot be stored efficiently at scale.
 
 This project delivers a deep-dive **Exploratory Data Analysis (EDA) and Feature Engineering pipeline** across 14 years of hourly energy consumption data (2004–2018) from **American Electric Power (AEP)**. The objective is to decode hidden consumption habits, isolate operational anomalies, and mathematically validate features to lay a flawless foundation for high-accuracy Predictive Forecasting Models.
 
 ---
 
-## 🚀 Key Objectives Addressed
+##  Key Objectives Addressed
 1. **Volatility Deciphering:** Quantifying daily, weekly, and seasonal demand fluctuations.
 2. **Anomaly Isolation:** Separating standard grid behavior from extreme climate shocks and hidden industrial surges.
 3. **Forecasting Readiness:** Feature engineering and statistical validation using autocorrelation modeling.
 
 ---
 
-## 🛠️ Tech Stack & Skills Demonstrated
+##  Tech Stack & Skills Demonstrated
 * **Languages:** Python (Pandas, NumPy)
 * **Visualization:** Seaborn, Matplotlib (Advanced GridSpec & Multi-Panel Dashboards)
 * **Feature Engineering:** Automated US Federal Holidays API Mapping, Time-Series Lag Generation
