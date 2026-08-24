@@ -24,7 +24,7 @@ This project delivers a deep-dive **Exploratory Data Analysis (EDA) and Feature 
 
 ---
 
-## 📊 Core Analytical Milestones & Key Findings
+##  Core Analytical Milestones & Key Findings
 
 ### 1. Outlier & Structural Spread Panel (Univariate Analysis)
 We isolated extreme operational shocks from normal grid baseline activity using a synchronized Boxplot and Violin Plot dashboard.
@@ -61,7 +61,7 @@ Before deploying predictive algorithms, we statistically validated our lag featu
 
 ---
 
-## 💡 Operational Impact for Grid Engineers
+##  Operational Impact for Grid Engineers
 * **Cost Minimization:** Generators can optimize fuel consumption by dropping production during the Spring/Autumn "Comfort Deadbands" and late-night valleys.
 * **Blackout Prevention:** Reserves can be dynamically scheduled to handle the aggressive **Evening Peak** and the newly discovered **Post-Holiday Rebound Shock**.
 * **High Predictability:** The data is structurally robust, non-random, and fully prepared for deployment in predictive modeling.
@@ -70,7 +70,7 @@ Before deploying predictive algorithms, we statistically validated our lag featu
 *Developed as part of the Advanced Time-Series Analytics & Grid Optimization Initiative.*
 
 
-## 🤝 Connect & Collaborate
+##  Connect & Collaborate
 If you are looking for a **Data Scientist** who loves translating heavy time-series infrastructure challenges into scalable predictive solutions,
 let's connect!
 
